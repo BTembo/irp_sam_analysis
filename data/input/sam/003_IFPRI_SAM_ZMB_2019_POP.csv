@@ -1,0 +1,20 @@
+﻿Representative Household Populations,Code,Number (1000s of people),Share
+All households,h_ALL,"17,861",100.0
+Quintile 1,h_Q1,"3,574",20.0
+Quintile 2,h_Q2,"3,576",20.0
+Quintile 3,h_Q3,"3,569",20.0
+Quintile 4,h_Q4,"3,571",20.0
+Quintile 5,h_Q5,"3,571",20.0
+Rural households,h_RUR,"10,416",58.3
+Rural quintile 1,h_rur1,"3,258",18.2
+Rural quintile 2,h_rur2,"3,000",16.8
+Rural quintile 3,h_rur3,"2,318",13.0
+Rural quintile 4,h_rur4,"1,325",7.4
+Rural quintile 5,h_rur5,515,2.9
+Urban households,h_URB,"7,445",41.7
+Urban quintile 1,h_urb1,316,1.8
+Urban quintile 2,h_urb2,575,3.2
+Urban quintile 3,h_urb3,"1,252",7.0
+Urban quintile 4,h_urb4,"2,247",12.6
+Urban quintile 5,h_urb5,"3,056",17.1
+,,,
